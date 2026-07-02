@@ -10,9 +10,10 @@ from .scheduler import (
     find_meeting_times,
     balance_groups,
     schedule,
+    compute_peak_concurrency,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 __all__ = [
     "Person",
     "Group",
@@ -23,4 +24,5 @@ __all__ = [
     "find_meeting_times",
     "balance_groups",
     "schedule",
+    "compute_peak_concurrency",
 ]
